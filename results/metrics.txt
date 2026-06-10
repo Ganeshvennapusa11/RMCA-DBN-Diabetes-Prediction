@@ -1,0 +1,54 @@
+RMCA-DBN: Residual Multi-Channel Attention-Based Deep Belief Network
+Diabetes Prediction Results
+
+Dataset:
+Kaggle Diabetes Prediction Dataset
+100,000 Patient Records
+
+Test Set Performance
+--------------------
+Accuracy      : 96.83%
+Precision     : 93.40%
+Recall        : 67.47%
+F1-Score      : 78.35%
+Specificity   : 99.56%
+MCC           : 0.7787
+ROC-AUC       : 0.9353
+PR-AUC        : 0.7795
+
+Confusion Matrix
+----------------
+True Negatives  (TN): 18219
+False Positives (FP): 81
+False Negatives (FN): 553
+True Positives  (TP): 1147
+
+Ablation Study
+--------------
+Baseline (Dense + LR)
+Accuracy  : 93.36%
+Precision : 0.5795
+Recall    : 0.7994
+F1-Score  : 0.6719
+
+Dense + DBN (Without RMCA)
+Accuracy  : 95.87%
+Precision : 0.8083
+Recall    : 0.6747
+F1-Score  : 0.7355
+
+RMCA + LR (Without DBN)
+Accuracy  : 93.45%
+Precision : 0.5817
+Recall    : 0.8165
+F1-Score  : 0.6794
+
+RMCA + DBN + LR (Proposed)
+Accuracy  : 96.83%
+Precision : 0.9340
+Recall    : 0.6747
+F1-Score  : 0.7835
+Specificity : 0.9956
+MCC         : 0.7787
+ROC-AUC     : 0.9353
+PR-AUC      : 0.7795
